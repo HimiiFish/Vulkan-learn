@@ -1,0 +1,73 @@
+# Visual Studio 用户与缓存
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
+*.VC.opendb
+*.vsidx
+
+# 预编译头与智能感知
+*.ipch
+*.pch
+ipch/
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+
+# 编译与链接产物
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+*.obj
+*.iobj
+*.pdb
+*.ipdb
+*.ilk
+*.idb
+*.exe
+*.dll
+*.lib
+*.exp
+*.tlog
+*.log
+*.recipe
+*.lastbuildstate
+*.Build.CppClean.log
+
+# Visual Studio 临时文件
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.cachefile
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# 编辑器与本地环境
+.idea/
+*.code-workspace
+.env
+.env.*
